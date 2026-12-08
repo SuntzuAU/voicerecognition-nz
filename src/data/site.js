@@ -31,10 +31,10 @@ export const srcEditions = [
 ];
 
 export const dp16Options = [
-  { name: 'Full licence (download)', price: 'NZ$1,174', url: links.dp16Download },
-  { name: 'Annual subscription', price: 'NZ$939', url: links.dp16Subscription },
-  { name: 'Upgrade', price: 'from NZ$585', url: links.dp16Upgrade },
-  { name: 'Educational / student', price: 'NZ$644', url: links.dp16Student },
+  { name: 'Full licence (download)', price: 'NZ$1,172', url: links.dp16Download },
+  { name: 'Annual subscription', price: 'NZ$937', url: links.dp16Subscription },
+  { name: 'Upgrade', price: 'from NZ$584', url: links.dp16Upgrade },
+  { name: 'Educational / student', price: 'NZ$643', url: links.dp16Student },
 ];
 
 export const dmoFrom = 'NZ$1,399';
