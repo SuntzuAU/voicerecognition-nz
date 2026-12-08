@@ -5,27 +5,28 @@ export const VRA = 'https://www.voicerecognition.com.au';
 export const pricesAsAt = '8 December 2026';
 export const email = 'russell@voicerecognition.com.au';
 
+// Every store link carries ?country=NZ so the store opens in its New Zealand market (NZD prices).
 export const links = {
-  srcFree: `${VRA}/products/speech-recognition-cloud-free-edition`,
-  srcAll: `${VRA}/collections/speech-to-text-software`,
-  srcDownload: `${VRA}/pages/transcribe-recorded-audio-automatically`,
-  srcMedicalTrial: `${VRA}/pages/medical-speech-to-text-software`,
-  srcPersonal: `${VRA}/products/speech-recognition-cloud-personal-edition-1-year-subscription`,
-  srcProfessional: `${VRA}/products/speech-recognition-cloud-professional`,
-  srcMedical: `${VRA}/products/speech-recognition-cloud-medical`,
-  dmo: `${VRA}/products/dragon-medical-one`,
-  dragonPro: `${VRA}/collections/dragon-professional`,
-  dp16Download: `${VRA}/products/dragon-professional-16-download`,
-  dp16Subscription: `${VRA}/products/dragon-professional-16-annual-subscription`,
-  dp16Upgrade: `${VRA}/products/dragon-professional-16-upgrade`,
-  dp16Student: `${VRA}/products/dragon-professional-16-educational-student`,
+  srcFree: `${VRA}/products/speech-recognition-cloud-free-edition?country=NZ`,
+  srcAll: `${VRA}/collections/speech-to-text-software?country=NZ`,
+  srcDownload: `${VRA}/pages/transcribe-recorded-audio-automatically?country=NZ`,
+  srcMedicalTrial: `${VRA}/pages/medical-speech-to-text-software?country=NZ`,
+  srcPersonal: `${VRA}/products/speech-recognition-cloud-personal-edition-1-year-subscription?country=NZ`,
+  srcProfessional: `${VRA}/products/speech-recognition-cloud-professional?country=NZ`,
+  srcMedical: `${VRA}/products/speech-recognition-cloud-medical?country=NZ`,
+  dmo: `${VRA}/products/dragon-medical-one?country=NZ`,
+  dragonPro: `${VRA}/collections/dragon-professional?country=NZ`,
+  dp16Download: `${VRA}/products/dragon-professional-16-download?country=NZ`,
+  dp16Subscription: `${VRA}/products/dragon-professional-16-annual-subscription?country=NZ`,
+  dp16Upgrade: `${VRA}/products/dragon-professional-16-upgrade?country=NZ`,
+  dp16Student: `${VRA}/products/dragon-professional-16-educational-student?country=NZ`,
 };
 
 export const srcEditions = [
   { name: 'Free', price: 'NZ$0', note: 'Free plan, no credit card', url: links.srcFree, cta: 'Download free' },
   { name: 'Personal', price: 'NZ$188', note: 'per year', url: links.srcPersonal, cta: 'See Personal' },
-  { name: 'Professional', price: 'NZ$354', note: 'per year', url: links.srcProfessional, cta: 'See Professional', featured: true },
-  { name: 'Medical Ultra', price: 'NZ$779', note: 'per year, medical vocabulary included', url: links.srcMedical, cta: 'See Medical Ultra' },
+  { name: 'Professional', price: 'NZ$353', note: 'per year', url: links.srcProfessional, cta: 'See Professional', featured: true },
+  { name: 'Medical Ultra', price: 'NZ$776', note: 'per year, medical vocabulary included', url: links.srcMedical, cta: 'See Medical Ultra' },
 ];
 
 export const dp16Options = [
@@ -35,7 +36,7 @@ export const dp16Options = [
   { name: 'Educational / student', price: 'NZ$644', url: links.dp16Student },
 ];
 
-export const dmoFrom = 'NZ$1,760';
+export const dmoFrom = 'NZ$1,399';
 
 // Photos: generated with the network image Worker and stored in the shared image bucket.
 export const R2 = 'https://pub-c7a09e1ddb7c45e6a38fcdca1e4b6897.r2.dev';
