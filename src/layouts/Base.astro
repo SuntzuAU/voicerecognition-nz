@@ -106,9 +106,6 @@ const nav = [
     .spec th[scope=row]{width:36%;text-transform:none;letter-spacing:0;font-size:15px;color:var(--ink);font-weight:600;vertical-align:top}
     .spec td{color:var(--body)}
     /* header and footer */
-    .topbar{background:var(--navy);color:#fff;font-size:13px}
-    .topbar .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;padding-top:9px;padding-bottom:9px}
-    .topbar a{color:#fff}
     .head .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding-top:18px;padding-bottom:18px}
     /* Logo: source image is 1376x768. Wordmark sits at x 84-1287, y 272-446. Scale 0.1912 gives a 230px wide mark. */
     .logo{position:relative;display:block;width:230px;height:46px;text-decoration:none;flex:none}
@@ -128,7 +125,6 @@ const nav = [
   </style>
 </head>
 <body>
-  <div class="topbar"><div class="wrap"><span>From Voice Recognition Australia &middot; Since 2003</span><span>Pricing in NZD &middot; <a href="/#talk">Contact us</a></span></div></div>
   <header class="head"><div class="wrap">
     <a class="logo" href="/" aria-label="Voice Recognition New Zealand, home"><span class="logo-mark"><img src={logoSrc} alt="" width="263" height="147" /></span><span class="logo-nz" aria-hidden="true">NEW ZEALAND</span></a>
     <nav class="nav" aria-label="Main">
