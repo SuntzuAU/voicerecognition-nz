@@ -8,8 +8,9 @@ export const email = 'russell@voicerecognition.com.au';
 // Every store link carries ?country=NZ so the store opens in its New Zealand market (NZD prices).
 export const links = {
   srcFree: `${VRA}/products/speech-recognition-cloud-free-edition?country=NZ`,
-  srcAll: `${VRA}/collections/speech-to-text-software?country=NZ`,
-  srcDownload: `${VRA}/pages/transcribe-recorded-audio-automatically?country=NZ`,
+  // The store's plans page and audio-transcription page print fixed Australian-dollar prices, so NZ visitors are not sent there.
+  srcAll: '/speech-recognition-cloud/#prices',
+  srcDownload: `${VRA}/products/speech-recognition-cloud-free-edition?country=NZ`,
   srcMedicalTrial: `${VRA}/pages/medical-speech-to-text-software?country=NZ`,
   srcPersonal: `${VRA}/products/speech-recognition-cloud-personal-edition-1-year-subscription?country=NZ`,
   srcProfessional: `${VRA}/products/speech-recognition-cloud-professional?country=NZ`,
@@ -26,7 +27,7 @@ export const srcEditions = [
   { name: 'Free', price: 'NZ$0', note: 'Free plan, no credit card', url: links.srcFree, cta: 'Download free' },
   { name: 'Personal', price: 'NZ$188', note: 'per year', url: links.srcPersonal, cta: 'See Personal' },
   { name: 'Professional', price: 'NZ$353', note: 'per year', url: links.srcProfessional, cta: 'See Professional', featured: true },
-  { name: 'Medical Ultra', price: 'NZ$776', note: 'per year, medical vocabulary included', url: links.srcMedical, cta: 'See Medical Ultra' },
+  { name: 'Medical Ultra', price: 'NZ$777', note: 'per year, medical vocabulary included', url: links.srcMedical, cta: 'See Medical Ultra' },
 ];
 
 export const dp16Options = [
