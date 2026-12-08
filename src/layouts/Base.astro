@@ -1,11 +1,11 @@
 ---
-import { email, pricesAsAt, logoSrc } from '../data/site.js';
+import { pricesAsAt, logoSrc } from '../data/site.js';
 const { title, description, path = '/', crumb = null, faqs = [], schema = [] } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
 const home = new URL('/', Astro.site).href;
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization', '@id': `${home}#org`,
-  name: 'Voice Recognition New Zealand', url: home, email,
+  name: 'Voice Recognition New Zealand', url: home,
   parentOrganization: { '@type': 'Organization', name: 'Voice Recognition Australia', url: 'https://www.voicerecognition.com.au/', foundingDate: '2003' },
   areaServed: { '@type': 'Country', name: 'New Zealand' },
 };
@@ -103,6 +103,11 @@ const nav = [
     .prose p.answer{color:var(--ink);font-weight:600;font-size:18px}
     .prose ul{margin:0;padding-left:22px;color:var(--body);display:flex;flex-direction:column;gap:6px}
     .verified{font-size:13px;color:var(--muted)}
+    .talk-form{background:#fff;border-radius:14px;overflow:hidden;max-width:560px;width:100%;color:var(--ink)}
+    .talk-form form{margin:0 auto!important;max-width:100%!important;box-shadow:none!important}
+    .break{padding:0}
+    .break img{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:14px}
+    .stat{font-family:inherit;font-size:34px;font-weight:700;color:var(--blue);line-height:1.1}
     .spec th[scope=row]{width:36%;text-transform:none;letter-spacing:0;font-size:15px;color:var(--ink);font-weight:600;vertical-align:top}
     .spec td{color:var(--body)}
     /* header and footer */
@@ -137,11 +142,11 @@ const nav = [
   <section class="talk section" id="talk"><div class="wrap split">
     <div class="stack">
       <h2>Talk to a person.</h2>
-      <p class="lead">Large team, hospital or department in New Zealand? Email Russell Bewsell, founder of Voice Recognition Australia, directly.</p>
+      <p class="lead">Large team, hospital or department in New Zealand? Send a message to Russell Bewsell, founder of Voice Recognition Australia. We reply within a few hours on business days.</p>
     </div>
-    <div class="stack">
-      <div><a class="btn light" href={`mailto:${email}?subject=New%20Zealand%20enquiry`}>Email Russell</a></div>
-      <p class="small" style="color:#C9D2EE">{email}</p>
+    <div class="talk-form">
+      <div class="_form_312"></div>
+      <script is:inline src="https://voicerecognition.activehosted.com/f/embed.php?id=312" charset="utf-8"></script>
     </div>
   </div></section>
 

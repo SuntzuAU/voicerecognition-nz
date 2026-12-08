@@ -3,7 +3,6 @@
 // as read on 8 December 2026. They move with the exchange rate: re-check before relying on them.
 export const VRA = 'https://www.voicerecognition.com.au';
 export const pricesAsAt = '8 December 2026';
-export const email = 'russell@voicerecognition.com.au';
 
 // Every store link carries ?country=NZ so the store opens in its New Zealand market (NZD prices).
 export const links = {
@@ -44,6 +43,8 @@ export const R2 = 'https://pub-c7a09e1ddb7c45e6a38fcdca1e4b6897.r2.dev';
 export const photos = {
   hero: { src: `${R2}/voicerecognition-nz/2026/12/08/speech-recognition-new-zealand-doctor-dictating-phone-42327244.jpg`, alt: 'A doctor in a clinic corridor dictating a voice note into his phone' },
   dmo: { src: `${R2}/voicerecognition-nz/2026/12/08/dragon-medical-one-new-zealand-gp-dictating-notes-02851956.jpg`, alt: 'A general practitioner dictating clinical notes at her desk with a handheld microphone' },
+  guideDmoPhone: { src: `${R2}/voicerecognition-nz/2026/12/08/dragon-medical-one-nz-guide-doctor-dictating-phone-between-r-74b9c14c.jpg`, alt: 'A doctor in a clinic corridor dictating into his phone, with a consulting room computer behind him' },
+  guideDmoDesk: { src: `${R2}/voicerecognition-nz/2026/12/08/dragon-medical-one-nz-guide-specialist-dictating-letter-head-7339e35d.jpg`, alt: 'A specialist at her desk dictating a letter with a handheld microphone' },
   dragonPro: { src: `${R2}/voicerecognition-nz/2026/12/08/dragon-professional-16-new-zealand-lawyer-dictating-headset-f6abf0aa.jpg`, alt: 'A lawyer dictating at his desk with a headset microphone and a Windows laptop' },
 };
 // Logo: the Voice Recognition Australia wordmark, served from the store, cropped above its "AUSTRALIA" line.

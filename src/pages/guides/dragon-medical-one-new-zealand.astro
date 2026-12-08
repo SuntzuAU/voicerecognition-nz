@@ -7,7 +7,7 @@ const faqs = [
   { q: 'Does Dragon Medical One work with New Zealand practice software?', a: 'Dragon Medical One types wherever your cursor is in a Windows application, so it is not tied to one patient management system. Voice Recognition Australia has not tested every New Zealand system, so ask for a free trial and check it in your own software before you buy.' },
   { q: 'Is Dragon Medical One well reviewed?', a: 'On the Voice Recognition Australia store, Dragon Medical One had 7 customer reviews averaging 5 out of 5 on 8 December 2026. Those reviewers are Australian customers. Microsoft reports that 92% of surveyed customers would recommend it to a colleague, from its own survey of 170 customers in December 2024.' },
   { q: 'What are the alternatives to Dragon Medical One in New Zealand?', a: 'There are three kinds of alternative. Speech Recognition Cloud Medical Ultra is cheaper cursor-based dictation with medical vocabularies, at NZ$777 per year. Dragon Professional 16 is general dictation that works without an internet connection. AI scribes listen to the consultation and write a summary, which is a different job from word-for-word dictation.' },
-  { q: 'Can I try Dragon Medical One before I buy?', a: 'Yes. Voice Recognition Australia offers a free trial of Dragon Medical One. Email Russell Bewsell from the contact section of this site to request one for your practice.' },
+  { q: 'Can I try Dragon Medical One before I buy?', a: 'Yes. Voice Recognition Australia offers a free trial of Dragon Medical One. Use the enquiry form on this site to request one for your practice.' },
   { q: 'Can I dictate from my phone with Dragon Medical One?', a: 'Yes. The subscription includes PowerMic Mobile, an app that turns an iPhone or Android phone into a secure wireless microphone for whichever workstation you are using.' },
 ];
 
@@ -34,7 +34,7 @@ const article = {
       <span class="kick">Guide for New Zealand clinicians</span>
       <h1>Dragon Medical One:<br /><span class="accent">who uses it, and why.</span></h1>
       <p class="lead"><strong>Dragon Medical One is medical speech recognition software that types what a clinician says, word for word, into their clinical notes. This guide covers who uses it, how it works, what reviewers say, what it costs in New Zealand and the alternatives.</strong></p>
-      <div class="row"><a class="btn" href="/dragon-medical-one/">Price and how to buy</a><a class="btn ghost" href="/#talk">Ask for a free trial</a></div>
+      <div class="row"><a class="btn" href="/dragon-medical-one/">Price and how to buy</a><a class="btn ghost" href="#talk">Ask for a free trial</a></div>
     </div>
     <div><img class="photo" src={photos.dmo.src} alt={photos.dmo.alt} width="1376" height="768" fetchpriority="high" /></div>
   </div></section>
@@ -74,7 +74,11 @@ const article = {
       <li>you work in a practice or hospital that wants one product licensed per clinician</li>
     </ul>
     <p>It is less suited to you if your internet connection is unreliable, or if what you want is a tool that drafts the whole note from the conversation. Those are covered under alternatives below.</p>
+  </div></section>
 
+  <section class="section break" style="padding-top:56px"><div class="wrap"><img src={photos.guideDmoPhone.src} alt={photos.guideDmoPhone.alt} width="3168" height="1344" loading="lazy" /></div></section>
+
+  <section class="section"><div class="wrap prose">
     <h2>How does Dragon Medical One work?</h2>
     <p class="answer">You choose your medical specialty, click where the text should go, and talk. Dragon Medical One types at your cursor in any application.</p>
     <p>Microsoft lists these features for Dragon Medical One:</p>
@@ -90,19 +94,30 @@ const article = {
     <p class="answer">Dragon Medical One types wherever your cursor is in a Windows application, so it is not tied to one patient management system.</p>
     <p>Voice Recognition Australia has not tested every New Zealand practice system. The honest way to find out is to try it in yours. Ask for a free trial, open the notes screen you use every day and dictate into it. In hospitals, Dragon Medical One is used with clinical systems including Epic and Cerner.</p>
 
-    <h2>What do reviewers say about Dragon Medical One?</h2>
-    <p class="answer">On the Voice Recognition Australia store, Dragon Medical One had 7 customer reviews averaging 5 out of 5 on 8 December 2026.</p>
-    <p>Those reviewers are Australian customers, because most of Voice Recognition Australia's customers to date are in Australia.</p>
-    <p>Two wider measures, both from the maker or the industry, are worth knowing:</p>
-    <ul>
-      <li>Microsoft reports that 92% of customers would recommend Dragon Medical One to a colleague. That figure is from Microsoft's own survey of 170 customers in December 2024.</li>
-      <li>Dragon Medical One was named Best in KLAS: Software and Services for five consecutive years, 2021 to 2025. KLAS is a healthcare technology research firm that rates products on customer feedback.</li>
-    </ul>
+  </div></section>
 
+  <section class="section cream"><div class="wrap stack" style="gap:24px">
+    <div class="prose">
+      <h2>What do reviewers say about Dragon Medical One?</h2>
+      <p class="answer">On the Voice Recognition Australia store, Dragon Medical One had 7 customer reviews averaging 5 out of 5 on 8 December 2026.</p>
+      <p>Those reviewers are Australian customers, because most of Voice Recognition Australia's customers to date are in Australia. Two wider measures are worth knowing as well.</p>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
+      <div class="card"><span class="stat">5 out of 5</span><b>Store reviews</b><span class="small">Average of 7 customer reviews on the Voice Recognition Australia store, 8 December 2026. Australian customers.</span></div>
+      <div class="card"><span class="stat">92%</span><b>Would recommend it</b><span class="small">Share of customers who would recommend Dragon Medical One to a colleague. Microsoft's own survey of 170 customers, December 2024.</span></div>
+      <div class="card"><span class="stat">5 years</span><b>Best in KLAS</b><span class="small">Named Best in KLAS: Software and Services, 2021 to 2025. KLAS is a healthcare technology research firm that rates products on customer feedback.</span></div>
+    </div>
+  </div></section>
+
+  <section class="section break" style="background:var(--cream);padding-bottom:56px"><div class="wrap"><img src={photos.guideDmoDesk.src} alt={photos.guideDmoDesk.alt} width="3168" height="1344" loading="lazy" /></div></section>
+
+  <section class="section"><div class="wrap prose">
     <h2>How much does Dragon Medical One cost in New Zealand?</h2>
     <p class="answer">Dragon Medical One costs from {dmoFrom} per user, per year from Voice Recognition Australia, priced in New Zealand dollars.</p>
-    <p>That covers one clinician for 12 months and includes the PowerMic Mobile app, remote installation, one hour of personalised training and technical support. Practices and hospitals licensing several clinicians can <a href="/#talk">ask about volume pricing</a>. The full price details are on the <a href="/dragon-medical-one/">Dragon Medical One in New Zealand</a> page.</p>
+    <p>That covers one clinician for 12 months and includes the PowerMic Mobile app, remote installation, one hour of personalised training and technical support. Practices and hospitals licensing several clinicians can <a href="#talk">ask about volume pricing</a>. The full price details are on the <a href="/dragon-medical-one/">Dragon Medical One in New Zealand</a> page.</p>
+  </div></section>
 
+  <section class="section cream"><div class="wrap prose">
     <h2>What are the alternatives to Dragon Medical One?</h2>
     <p class="answer">There are three kinds of alternative: cheaper cursor-based dictation, offline dictation, and AI scribes.</p>
   </div>
@@ -121,17 +136,19 @@ const article = {
   </div>
   <div class="wrap prose" style="margin-top:28px">
     <p>Dictation and AI scribes do different jobs, and the two can sit side by side: a scribe for the consultation note, dictation for letters and reports where exact wording matters.</p>
+  </div></section>
 
+  <section class="section"><div class="wrap prose">
     <h2>How do I get started with Dragon Medical One in New Zealand?</h2>
     <p class="answer">Ask for a free trial, test it in your own clinical software, then buy a subscription for each clinician who will dictate.</p>
     <ul>
-      <li><a href="/#talk">Email Russell</a> to request a trial or volume pricing.</li>
+      <li><a href="#talk">Send us a message</a> to request a trial or volume pricing.</li>
       <li>Installation is done remotely, and each subscription includes one hour of personalised training.</li>
       <li>When you are ready, buy from the <a href="/dragon-medical-one/">Dragon Medical One in New Zealand</a> page.</li>
     </ul>
   </div></section>
 
-  <section class="section"><div class="wrap narrow">
+  <section class="section cream"><div class="wrap narrow">
     <h2 style="text-align:center;margin-bottom:24px">Dragon Medical One guide: common questions</h2>
     {faqs.map((f) => <details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
   </div></section>
