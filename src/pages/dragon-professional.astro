@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { links, dp16Options, pricesAsAt } from '../data/site.js';
+import { links, dp16Options, pricesAsAt, photos } from '../data/site.js';
 
 const faqs = [
   { q: 'Can I buy Dragon Professional 16 in New Zealand?', a: 'Yes. Voice Recognition Australia sells Dragon Professional 16 to New Zealand customers through its online store, with prices shown in New Zealand dollars. It is available as a full licence download, an annual subscription, an upgrade and an educational or student licence.' },
@@ -19,11 +19,14 @@ const faqs = [
   crumb="Dragon Professional 16"
   faqs={faqs}
 >
-  <section class="section cream"><div class="wrap stack">
+  <section class="section cream"><div class="wrap split">
+    <div class="stack">
     <span class="kick">Desktop dictation software for Windows</span>
     <h1>Dragon Professional 16<br /><span class="accent">in New Zealand.</span></h1>
     <p class="lead"><strong>Dragon Professional 16 is dictation software installed on your Windows PC that works offline after activation. New Zealand customers can buy it from Voice Recognition Australia, which has supplied and supported Dragon since 2003.</strong></p>
     <div class="row"><a class="btn" href={links.dragonPro}>See Dragon Professional options</a><a class="btn ghost" href="/#talk">Ask a question</a></div>
+  </div>
+    <div><img class="photo" src={photos.dragonPro.src} alt={photos.dragonPro.alt} width="1376" height="768" fetchpriority="high" /></div>
   </div></section>
 
   <section class="section"><div class="wrap stack" style="gap:20px">

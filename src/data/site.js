@@ -34,3 +34,13 @@ export const dp16Options = [
 ];
 
 export const dmoFrom = 'NZ$1,760';
+
+// Photos: generated with the network image Worker and stored in the shared image bucket.
+export const R2 = 'https://pub-c7a09e1ddb7c45e6a38fcdca1e4b6897.r2.dev';
+export const photos = {
+  hero: { src: `${R2}/voicerecognition-nz/2026/12/08/speech-recognition-new-zealand-doctor-dictating-phone-42327244.jpg`, alt: 'A doctor in a clinic corridor dictating a voice note into his phone' },
+  dmo: { src: `${R2}/voicerecognition-nz/2026/12/08/dragon-medical-one-new-zealand-gp-dictating-notes-02851956.jpg`, alt: 'A general practitioner dictating clinical notes at her desk with a handheld microphone' },
+  dragonPro: { src: `${R2}/voicerecognition-nz/2026/12/08/dragon-professional-16-new-zealand-lawyer-dictating-headset-f6abf0aa.jpg`, alt: 'A lawyer dictating at his desk with a headset microphone and a Windows laptop' },
+};
+// Logo: the Voice Recognition Australia wordmark, served from the store, cropped above its "AUSTRALIA" line.
+export const logoSrc = `${VRA}/cdn/shop/files/vra-logo-cobalt-header.png?width=600`;

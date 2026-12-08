@@ -1,5 +1,5 @@
 ---
-import { email, pricesAsAt } from '../data/site.js';
+import { email, pricesAsAt, logoSrc } from '../data/site.js';
 const { title, description, path = '/', crumb = null, faqs = [], schema = [] } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
 const home = new URL('/', Astro.site).href;
@@ -39,7 +39,7 @@ const nav = [
   <meta property="og:locale" content="en_NZ" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
   {allSchema.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
   <slot name="head" />
   <style is:global>
@@ -110,8 +110,12 @@ const nav = [
     .topbar .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;padding-top:9px;padding-bottom:9px}
     .topbar a{color:#fff}
     .head .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding-top:18px;padding-bottom:18px}
-    .logo{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:22px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
-    .logo small{display:inline-block;margin-left:8px;font-size:11px;letter-spacing:.2em;font-weight:700;color:var(--muted)}
+    /* Logo: source image is 1376x768. Wordmark sits at x 84-1287, y 272-446. Scale 0.1912 gives a 230px wide mark. */
+    .logo{position:relative;display:block;width:230px;height:46px;text-decoration:none;flex:none}
+    .logo-mark{position:absolute;left:0;top:0;width:230px;height:33px;overflow:hidden}
+    .logo-mark img{position:absolute;left:-16px;top:-52px;width:263px;height:auto;max-width:none}
+    .logo-nz{position:absolute;left:110.5px;top:34px;font:700 10.7px/1 Inter,system-ui,sans-serif;letter-spacing:3.58px;color:rgb(81,87,94);white-space:nowrap}
+    .photo{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;display:block;background:#D9E0EE}
     .nav{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:14px;font-weight:600}
     .nav a{color:var(--ink);text-decoration:none;padding:6px 0}
     .nav a:hover,.nav a[aria-current=page]{color:var(--blue)}
@@ -126,7 +130,7 @@ const nav = [
 <body>
   <div class="topbar"><div class="wrap"><span>From Voice Recognition Australia &middot; Since 2003</span><span>Pricing in NZD &middot; <a href="/#talk">Contact us</a></span></div></div>
   <header class="head"><div class="wrap">
-    <a class="logo" href="/">voice<span class="accent">recognition</span><small>NEW ZEALAND</small></a>
+    <a class="logo" href="/" aria-label="Voice Recognition New Zealand, home"><span class="logo-mark"><img src={logoSrc} alt="" width="263" height="147" /></span><span class="logo-nz" aria-hidden="true">NEW ZEALAND</span></a>
     <nav class="nav" aria-label="Main">
       {nav.map((n) => <a href={n.url} aria-current={n.url === path ? 'page' : undefined}>{n.label}</a>)}
     </nav>

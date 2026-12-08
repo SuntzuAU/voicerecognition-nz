@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { links, srcEditions, pricesAsAt } from '../data/site.js';
+import { links, srcEditions, pricesAsAt, photos } from '../data/site.js';
 
 const faqs = [
   { q: 'Can I buy Speech Recognition Cloud in New Zealand?', a: 'Yes. Speech Recognition Cloud is sold to New Zealand customers through the Voice Recognition Australia online store, with prices shown in New Zealand dollars. It is a download for Windows 10 and Windows 11, so there is nothing to ship. New Zealand users can start on the Free plan without a credit card and move to a paid edition later.' },
@@ -19,12 +19,15 @@ const faqs = [
   crumb="Speech Recognition Cloud"
   faqs={faqs}
 >
-  <section class="section cream"><div class="wrap stack">
+  <section class="section cream"><div class="wrap split">
+    <div class="stack">
     <span class="kick">Speech to text software for Windows</span>
     <h1>Speech Recognition Cloud<br /><span class="accent">in New Zealand.</span></h1>
     <p class="lead"><strong>Speech Recognition Cloud is speech to text software for Windows that types what you say at your cursor, in any program. New Zealand customers can use the Free plan or buy a paid edition in New Zealand dollars.</strong></p>
     <div class="row"><a class="btn" href={links.srcFree}>Download free</a><a class="btn ghost" href={links.srcAll}>See all editions in NZD</a></div>
     <ul class="ticks"><li>Free plan, no credit card</li><li>30 days of Professional with every new account</li><li>Windows 10 and 11</li></ul>
+  </div>
+    <div><img class="photo" src={photos.hero.src} alt={photos.hero.alt} width="1376" height="768" fetchpriority="high" /></div>
   </div></section>
 
   <section class="section"><div class="wrap stack" style="gap:20px">

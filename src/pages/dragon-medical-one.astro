@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { links, dmoFrom, pricesAsAt, VRA } from '../data/site.js';
+import { links, dmoFrom, pricesAsAt, VRA, photos } from '../data/site.js';
 
 const faqs = [
   { q: 'Can I buy Dragon Medical One in New Zealand?', a: `Yes. Voice Recognition Australia sells Dragon Medical One to New Zealand practices and clinicians through its online store, with prices shown in New Zealand dollars. Dragon Medical One is a cloud subscription licensed per clinician, so there is nothing to ship. The price is from ${dmoFrom} per user, per year.` },
@@ -19,12 +19,15 @@ const faqs = [
   crumb="Dragon Medical One"
   faqs={faqs}
 >
-  <section class="section cream"><div class="wrap stack">
+  <section class="section cream"><div class="wrap split">
+    <div class="stack">
     <span class="kick">Clinical dictation for practices and hospitals</span>
     <h1>Dragon Medical One<br /><span class="accent">in New Zealand.</span></h1>
     <p class="lead"><strong>Dragon Medical One is cloud-based clinical dictation software, licensed per clinician. New Zealand practices and hospitals can buy it from Voice Recognition Australia, which has supplied and supported Dragon since 2003.</strong></p>
     <p class="price" style="font-size:28px">From {dmoFrom} <span class="small" style="font-family:Inter,sans-serif;font-weight:400">per user, per year</span></p>
     <div class="row"><a class="btn" href={links.dmo}>See Dragon Medical One</a><a class="btn ghost" href="/#talk">Ask about volume pricing</a></div>
+  </div>
+    <div><img class="photo" src={photos.dmo.src} alt={photos.dmo.alt} width="1376" height="768" fetchpriority="high" /></div>
   </div></section>
 
   <section class="section"><div class="wrap stack" style="gap:20px">

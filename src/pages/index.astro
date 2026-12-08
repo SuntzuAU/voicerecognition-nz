@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { links, srcEditions, dmoFrom } from '../data/site.js';
+import { links, srcEditions, dmoFrom, photos } from '../data/site.js';
 import langOptions from '../data/lang-options.html?raw';
 const faqs = [
   { q: 'Are your prices in New Zealand dollars?', a: 'Yes. Our store shows New Zealand dollar prices to New Zealand visitors, converted from Australian dollars at the current rate. The checkout shows the final price before you pay.' },
@@ -22,7 +22,7 @@ const R2 = 'https://pub-c7a09e1ddb7c45e6a38fcdca1e4b6897.r2.dev';
     <link rel="preconnect" href="https://challenges.cloudflare.com" />
     <style is:inline>
       .hero{background:var(--cream)}
-      .hero .wrap{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:64px;padding-bottom:72px}
+      .hero .wrap{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:48px;padding-bottom:64px}
       .hero-copy{flex:1 1 440px;min-width:0}
       .hero-demo{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:14px}
       .live{font-weight:700;font-size:17px}
@@ -60,6 +60,7 @@ const R2 = 'https://pub-c7a09e1ddb7c45e6a38fcdca1e4b6897.r2.dev';
 
   <section class="hero"><div class="wrap">
     <div class="hero-copy stack">
+      <img class="photo" src={photos.hero.src} alt={photos.hero.alt} width="1376" height="768" fetchpriority="high" style="aspect-ratio:21/9;object-position:50% 22%" />
       <span class="kick">Voice Recognition &middot; New Zealand &middot; Since 2003</span>
       <h1>Speak. Don't type.<br /><span class="accent">Speech recognition for New Zealand.</span></h1>
       <p class="lead">Speech Recognition Cloud types what you say into any Windows program, punctuation included. Try it here. It's the real engine.</p>
@@ -144,6 +145,7 @@ const R2 = 'https://pub-c7a09e1ddb7c45e6a38fcdca1e4b6897.r2.dev';
     </div>
     <div class="grid g2">
       <div class="card" style="gap:14px">
+        <img class="photo" src={photos.dmo.src} alt={photos.dmo.alt} width="1376" height="768" loading="lazy" />
         <span class="kick">Practices and hospitals</span>
         <h3 style="font-size:26px">Dragon Medical One</h3>
         <p style="color:var(--body)">Cloud clinical dictation, licensed per user. Volume pricing for practices and hospitals.</p>
@@ -151,6 +153,7 @@ const R2 = 'https://pub-c7a09e1ddb7c45e6a38fcdca1e4b6897.r2.dev';
         <div class="row"><a class="btn ghost" href="/dragon-medical-one/">About Dragon Medical One</a></div>
       </div>
       <div class="card" style="gap:14px">
+        <img class="photo" src={photos.dragonPro.src} alt={photos.dragonPro.alt} width="1376" height="768" loading="lazy" />
         <span class="kick">Desktop licence</span>
         <h3 style="font-size:26px">Dragon Professional 16</h3>
         <p style="color:var(--body)">A desktop licence you own, for Windows. Full licence, annual subscription, upgrade and student options.</p>
