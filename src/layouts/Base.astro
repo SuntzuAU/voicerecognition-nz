@@ -1,6 +1,6 @@
 ---
 import { pricesAsAt, logoSrc } from '../data/site.js';
-const { title, description, path = '/', crumb = null, faqs = [], schema = [] } = Astro.props;
+const { title, description, path = '/', crumb = null, faqs = [], schema = [], talkTitle = 'Talk to a person.', talkLead = 'Large team, hospital or department in New Zealand? Send a message to Russell Bewsell, founder of Voice Recognition Australia. We reply within a few hours on business days.' } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
 const home = new URL('/', Astro.site).href;
 const org = {
@@ -105,6 +105,11 @@ const nav = [
     .verified{font-size:13px;color:var(--muted)}
     .talk-form{background:#fff;border-radius:14px;overflow:hidden;max-width:560px;width:100%;color:var(--ink)}
     .talk-form form{margin:0 auto!important;max-width:100%!important;box-shadow:none!important}
+    .cta{background:var(--navy);color:#fff;border-radius:14px;padding:32px 36px;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between}
+    .cta h3{color:#fff;font-size:24px;margin:0 0 6px}
+    .cta p{color:#C9D2EE;margin:0;max-width:560px}
+    .cta .row{flex-shrink:0}
+    .cta a.plain{color:#fff;font-weight:600}
     .break{padding:0}
     .break img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;border-radius:14px}
     .stat{font-family:inherit;font-size:34px;font-weight:700;color:var(--blue);line-height:1.1}
@@ -141,8 +146,8 @@ const nav = [
 
   <section class="talk section" id="talk"><div class="wrap split">
     <div class="stack">
-      <h2>Talk to a person.</h2>
-      <p class="lead">Large team, hospital or department in New Zealand? Send a message to Russell Bewsell, founder of Voice Recognition Australia. We reply within a few hours on business days.</p>
+      <h2>{talkTitle}</h2>
+      <p class="lead">{talkLead}</p>
     </div>
     <div class="talk-form">
       <div class="_form_312"></div>

@@ -1,13 +1,13 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { dmoFrom, pricesAsAt, photos } from '../../data/site.js';
+import { links, dmoFrom, pricesAsAt, photos } from '../../data/site.js';
 
 const faqs = [
   { q: 'Who uses Dragon Medical One?', a: 'Dragon Medical One is used by clinicians who write a lot: general practitioners, specialists and hospital doctors who dictate consultation notes, referral letters and reports instead of typing them. It suits clinicians who want their own words recorded exactly as spoken.' },
   { q: 'Does Dragon Medical One work with New Zealand practice software?', a: 'Dragon Medical One types wherever your cursor is in a Windows application, so it is not tied to one patient management system. Voice Recognition Australia has not tested every New Zealand system, so ask for a free trial and check it in your own software before you buy.' },
   { q: 'Is Dragon Medical One well reviewed?', a: 'On the Voice Recognition Australia store, Dragon Medical One had 7 customer reviews averaging 5 out of 5 on 8 December 2026. Those reviewers are Australian customers. Microsoft reports that 92% of surveyed customers would recommend it to a colleague, from its own survey of 170 customers in December 2024.' },
   { q: 'What are the alternatives to Dragon Medical One in New Zealand?', a: 'There are three kinds of alternative. Speech Recognition Cloud Medical Ultra is cheaper cursor-based dictation with medical vocabularies, at NZ$777 per year. Dragon Professional 16 is general dictation that works without an internet connection. AI scribes listen to the consultation and write a summary, which is a different job from word-for-word dictation.' },
-  { q: 'Can I try Dragon Medical One before I buy?', a: 'Yes. Voice Recognition Australia offers a free trial of Dragon Medical One. Use the enquiry form on this site to request one for your practice.' },
+  { q: 'Can I try medical dictation free before I buy?', a: 'Yes, in two ways. You can start a free 30-day trial of Speech Recognition Cloud Medical straight away, which is the lower-cost alternative to Dragon Medical One and runs on Windows 10 and 11. You can also request a free trial of Dragon Medical One itself through the enquiry form on this site.' },
   { q: 'Can I dictate from my phone with Dragon Medical One?', a: 'Yes. The subscription includes PowerMic Mobile, an app that turns an iPhone or Android phone into a secure wireless microphone for whichever workstation you are using.' },
 ];
 
@@ -28,13 +28,16 @@ const article = {
   crumb="Dragon Medical One guide"
   faqs={faqs}
   schema={[article]}
+  talkTitle="Want a Dragon Medical One trial?"
+  talkLead="Tell us about your practice and we will set up a free Dragon Medical One trial, or volume pricing for several clinicians. We reply within a few hours on business days."
 >
   <section class="section cream"><div class="wrap split">
     <div class="stack">
       <span class="kick">Guide for New Zealand clinicians</span>
       <h1>Dragon Medical One:<br /><span class="accent">who uses it, and why.</span></h1>
       <p class="lead"><strong>Dragon Medical One is medical speech recognition software that types what a clinician says, word for word, into their clinical notes. This guide covers who uses it, how it works, what reviewers say, what it costs in New Zealand and the alternatives.</strong></p>
-      <div class="row"><a class="btn" href="/dragon-medical-one/">Price and how to buy</a><a class="btn ghost" href="#talk">Ask for a free trial</a></div>
+      <div class="row"><a class="btn" href={links.srcMedicalTrial}>Try medical dictation free for 30 days</a><a class="btn ghost" href="/dragon-medical-one/">See the NZ price</a></div>
+      <p class="small">The free 30-day trial is Speech Recognition Cloud Medical, our lower-cost alternative. Want a trial of Dragon Medical One itself? <a href="#talk">Ask us</a>.</p>
     </div>
     <div><img class="photo" src={photos.dmo.src} alt={photos.dmo.alt} width="1376" height="768" fetchpriority="high" /></div>
   </div></section>
@@ -50,7 +53,7 @@ const article = {
           <tr><th scope="row">Price in New Zealand</th><td>From {dmoFrom} per user, per year.</td></tr>
           <tr><th scope="row">Included</th><td>Licence, PowerMic Mobile app, remote installation, one hour of personalised training, 12 months of technical support.</td></tr>
           <tr><th scope="row">Needs</th><td>A Windows PC, a microphone or phone, and an internet connection.</td></tr>
-          <tr><th scope="row">Free trial</th><td>Yes, on request.</td></tr>
+          <tr><th scope="row">Free trial</th><td>Dragon Medical One: on request. Speech Recognition Cloud Medical: free for 30 days, start today.</td></tr>
           <tr><th scope="row">Cheaper alternative</th><td>Speech Recognition Cloud Medical Ultra, NZ$777 per year.</td></tr>
         </tbody>
       </table>
@@ -107,6 +110,10 @@ const article = {
       <div class="card"><span class="stat">92%</span><b>Would recommend it</b><span class="small">Share of customers who would recommend Dragon Medical One to a colleague. Microsoft's own survey of 170 customers, December 2024.</span></div>
       <div class="card"><span class="stat">5 years</span><b>Best in KLAS</b><span class="small">Named Best in KLAS: Software and Services, 2021 to 2025. KLAS is a healthcare technology research firm that rates products on customer feedback.</span></div>
     </div>
+    <div class="cta">
+      <div><h3>Try medical dictation free for 30 days.</h3><p>Start with Speech Recognition Cloud Medical on your own Windows PC, in your own clinical software. It is the lower-cost alternative to Dragon Medical One.</p></div>
+      <div class="row"><a class="btn light" href={links.srcMedicalTrial}>Get free access</a><a class="plain" href="#talk">Or request a Dragon Medical One trial</a></div>
+    </div>
   </div></section>
 
   <section class="section break" style="background:var(--cream);padding-bottom:56px"><div class="wrap"><img src={photos.guideDmoDesk.src} alt={photos.guideDmoDesk.alt} width="3168" height="1344" loading="lazy" /></div></section>
@@ -136,13 +143,20 @@ const article = {
   </div>
   <div class="wrap prose" style="margin-top:28px">
     <p>Dictation and AI scribes do different jobs, and the two can sit side by side: a scribe for the consultation note, dictation for letters and reports where exact wording matters.</p>
-  </div></section>
+  </div>
+  <div class="wrap" style="margin-top:28px">
+    <div class="cta">
+      <div><h3>Not sure which one fits? Try the free one first.</h3><p>30 days of Speech Recognition Cloud Medical costs nothing. If you still want Dragon Medical One, it is from {dmoFrom} per user, per year.</p></div>
+      <div class="row"><a class="btn light" href={links.srcMedicalTrial}>Start the free 30-day trial</a><a class="plain" href="/dragon-medical-one/">See Dragon Medical One pricing</a></div>
+    </div>
+  </div>
+</section>
 
   <section class="section"><div class="wrap prose">
     <h2>How do I get started with Dragon Medical One in New Zealand?</h2>
-    <p class="answer">Ask for a free trial, test it in your own clinical software, then buy a subscription for each clinician who will dictate.</p>
+    <p class="answer">Start with a free trial, test it in your own clinical software, then buy a subscription for each clinician who will dictate.</p>
     <ul>
-      <li><a href="#talk">Send us a message</a> to request a trial or volume pricing.</li>
+      <li><a href={links.srcMedicalTrial}>Start a free 30-day trial</a> of Speech Recognition Cloud Medical today, or <a href="#talk">send us a message</a> to request a Dragon Medical One trial or volume pricing.</li>
       <li>Installation is done remotely, and each subscription includes one hour of personalised training.</li>
       <li>When you are ready, buy from the <a href="/dragon-medical-one/">Dragon Medical One in New Zealand</a> page.</li>
     </ul>
