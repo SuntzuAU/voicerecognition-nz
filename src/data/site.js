@@ -8,6 +8,8 @@ export const email = 'russell@voicerecognition.com.au';
 export const links = {
   srcFree: `${VRA}/products/speech-recognition-cloud-free-edition`,
   srcAll: `${VRA}/collections/speech-to-text-software`,
+  srcDownload: `${VRA}/pages/transcribe-recorded-audio-automatically`,
+  srcMedicalTrial: `${VRA}/pages/medical-speech-to-text-software`,
   srcPersonal: `${VRA}/products/speech-recognition-cloud-personal-edition-1-year-subscription`,
   srcProfessional: `${VRA}/products/speech-recognition-cloud-professional`,
   srcMedical: `${VRA}/products/speech-recognition-cloud-medical`,
@@ -44,3 +46,11 @@ export const photos = {
 };
 // Logo: the Voice Recognition Australia wordmark, served from the store, cropped above its "AUSTRALIA" line.
 export const logoSrc = `${VRA}/cdn/shop/files/vra-logo-cobalt-header.png?width=600`;
+
+// Videos: the same files the Voice Recognition Australia homepage plays, served from the store's video CDN.
+export const videos = {
+  desk: 'https://cdn.shopify.com/videos/c/o/v/ea48a9fe597943f19fa245971602c459.mp4',
+  phone: 'https://cdn.shopify.com/videos/c/o/v/990ecec908c64030bc4f14e1444407b4.mp4',
+  russellLandscape: 'https://cdn.shopify.com/videos/c/o/v/e5cd685011d6455b9b1d49a5afdc18fd.mp4',
+  russellVertical: 'https://cdn.shopify.com/videos/c/o/v/1c2af8a95ee54d3e9e57e3d652120d8a.mp4',
+};
