@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { links, dp16Options, pricesAsAt } from '../data/site.js';
+---
+<Base
+  title="Dragon Professional 16 in New Zealand | Voice Recognition NZ"
+  description="Dragon Professional 16 for Windows: full licence, annual subscription, upgrade and student options, priced in NZD. Supplied and supported by Voice Recognition Australia since 2003."
+  path="/dragon-professional/"
+>
+  <section class="section cream"><div class="wrap stack">
+    <span class="kick">Desktop licence</span>
+    <h1>Dragon Professional 16<br /><span class="accent">in New Zealand.</span></h1>
+    <p class="lead">A desktop licence you own, for Windows. We have supplied and supported Dragon since 2003, and we still do.</p>
+    <div class="row"><a class="btn" href={links.dragonPro}>See Dragon Professional options</a><a class="btn ghost" href="/#talk">Ask a question</a></div>
+  </div></section>
+
+  <section class="section"><div class="wrap stack" style="gap:24px">
+    <h2>Options and New Zealand pricing</h2>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Option</th><th>Price</th><th><span class="small" style="text-transform:none;letter-spacing:0">Store page</span></th></tr></thead>
+        <tbody>
+          {dp16Options.map((o) => (
+            <tr><td><b>{o.name}</b></td><td>{o.price}</td><td><a href={o.url}>View</a></td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="small">NZD prices as at {pricesAsAt}, converted from Australian dollars. The checkout shows the current price. Ask us about volume pricing.</p>
+  </div></section>
+
+  <section class="section cream"><div class="wrap grid g2">
+    <div class="card">
+      <span class="kick">Dragon Professional Anywhere</span>
+      <h3>On Dragon Professional Anywhere?</h3>
+      <p style="color:var(--body)">It can't be bought after 31 December 2026. Talk to us about your options.</p>
+      <div style="padding-top:8px"><a class="btn ghost" href="/#talk">Talk to us</a></div>
+    </div>
+    <div class="card">
+      <span class="kick">A lower-cost option</span>
+      <h3>Speech Recognition Cloud</h3>
+      <p style="color:var(--body)">Speech recognition for Windows that types into any program, from NZ$188 per year, with a free edition to try first.</p>
+      <div style="padding-top:8px"><a class="btn" href="/speech-recognition-cloud/">About Speech Recognition Cloud</a></div>
+    </div>
+  </div></section>
+</Base>

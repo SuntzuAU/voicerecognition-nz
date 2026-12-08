@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import { links, srcEditions, pricesAsAt } from '../data/site.js';
+---
+<Base
+  title="Speech Recognition Cloud in New Zealand | Dictation Software for Windows"
+  description="Speech Recognition Cloud is speech recognition software for Windows. Talk, and punctuated text appears at your cursor in any program. Free edition available. Paid editions priced in NZD."
+  path="/speech-recognition-cloud/"
+>
+  <section class="section cream"><div class="wrap stack">
+    <span class="kick">Speech recognition for Windows</span>
+    <h1>Speech Recognition Cloud<br /><span class="accent">for New Zealand.</span></h1>
+    <p class="lead">Click where the text should go, talk normally, and punctuated text appears at your cursor. It works in any Windows program and needs no voice training.</p>
+    <div class="row"><a class="btn" href={links.srcFree}>Download free</a><a class="btn ghost" href={links.srcAll}>See all editions in NZD</a></div>
+    <ul class="ticks"><li>Free plan, no credit card</li><li>30 days of Professional with every signup</li><li>Windows 10 and 11</li></ul>
+  </div></section>
+
+  <section class="section"><div class="wrap split">
+    <div class="stack">
+      <h2>Your cursor is the microphone.</h2>
+      <p class="lead">There is no separate dictation window to copy and paste from. The text lands wherever your cursor is.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Click where the text should go.</b><span>Patient records, Word, Outlook, a web form. Any Windows program.</span></li>
+      <li><b>Talk normally.</b><span>No voice training. Punctuation is included.</span></li>
+      <li><b>It types.</b><span>Punctuated text appears at your cursor.</span></li>
+    </ol>
+  </div></section>
+
+  <section class="section cream"><div class="wrap split">
+    <div class="stack">
+      <span class="kick">At your desk</span>
+      <h3>Talk, and it types into any Windows program.</h3>
+      <p style="color:var(--body)">Use it for emails, letters, reports and notes, in the software you already work in.</p>
+    </div>
+    <div class="stack">
+      <span class="kick">On your phone</span>
+      <h3>Record a voice note, and the text lands on your PC.</h3>
+      <p style="color:var(--body)">Dictate away from your desk and pick the text up when you are back at it.</p>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap stack" style="gap:28px">
+    <div class="stack" style="gap:10px">
+      <h2>Editions and New Zealand pricing</h2>
+      <p class="lead">Start on the Free edition and move up when you need to. Medical Ultra includes medical vocabulary.</p>
+    </div>
+    <div class="grid g4">
+      {srcEditions.map((e) => (
+        <div class={e.featured ? 'card featured' : 'card'}>
+          <h3>{e.name}</h3>
+          <p class="price">{e.price}</p>
+          <p class="small">{e.note}</p>
+          <div style="margin-top:auto;padding-top:10px"><a class={e.name === 'Free' ? 'btn' : 'btn ghost'} href={e.url}>{e.cta}</a></div>
+        </div>
+      ))}
+    </div>
+    <p class="small">NZD prices as at {pricesAsAt}, converted from Australian dollars. The checkout shows the current price. Student and multi-user packs are also available in the <a href={links.srcAll}>store</a>.</p>
+  </div></section>
+
+  <section class="section cream"><div class="wrap narrow">
+    <h2 style="text-align:center;margin-bottom:24px">Questions</h2>
+    <details class="faq"><summary>Is there really a free edition?</summary><p>Yes. The Free edition costs nothing and needs no credit card. Every signup also includes 30 days of Professional.</p></details>
+    <details class="faq"><summary>Do I have to train it to my voice?</summary><p>No. There is no voice training. Install it, click where you want the text, and talk.</p></details>
+    <details class="faq"><summary>Which edition do doctors use?</summary><p>Medical Ultra. It is the edition that includes medical vocabulary.</p></details>
+    <details class="faq"><summary>Are the prices in New Zealand dollars?</summary><p>Yes. The store shows New Zealand dollar prices to New Zealand visitors, and the checkout shows the final price before you pay.</p></details>
+  </div></section>
+</Base>

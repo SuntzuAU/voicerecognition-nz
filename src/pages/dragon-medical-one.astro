@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { links, dmoFrom, pricesAsAt } from '../data/site.js';
+---
+<Base
+  title="Dragon Medical One in New Zealand | Voice Recognition NZ"
+  description="Dragon Medical One is cloud clinical dictation, licensed per user. Supplied and supported by Voice Recognition Australia since 2003, with pricing in NZD."
+  path="/dragon-medical-one/"
+>
+  <section class="section cream"><div class="wrap stack">
+    <span class="kick">Practices and hospitals</span>
+    <h1>Dragon Medical One<br /><span class="accent">in New Zealand.</span></h1>
+    <p class="lead">Cloud clinical dictation, licensed per user. We have supplied and supported Dragon since 2003, and we still do.</p>
+    <p class="price" style="font-size:28px">From {dmoFrom} <span class="small" style="font-family:Inter,sans-serif;font-weight:400">per user, per year</span></p>
+    <div class="row"><a class="btn" href={links.dmo}>See Dragon Medical One</a><a class="btn ghost" href="/#talk">Ask about volume pricing</a></div>
+    <p class="small">NZD price as at {pricesAsAt}, converted from Australian dollars. The checkout shows the current price.</p>
+  </div></section>
+
+  <section class="section"><div class="wrap grid g2">
+    <div class="card">
+      <h3>Per-user licensing</h3>
+      <p style="color:var(--body)">Each clinician has their own licence, billed per user, per year.</p>
+    </div>
+    <div class="card">
+      <h3>Volume pricing</h3>
+      <p style="color:var(--body)">Practices and hospitals licensing several clinicians can ask us for volume pricing.</p>
+    </div>
+    <div class="card">
+      <h3>Supported by people who know Dragon</h3>
+      <p style="color:var(--body)">Voice Recognition Australia has supplied and supported Dragon since 2003.</p>
+    </div>
+    <div class="card">
+      <h3>Renewing an existing licence</h3>
+      <p style="color:var(--body)">Already on Dragon Medical One? Email us with what you have and we will tell you your options.</p>
+    </div>
+  </div></section>
+
+  <section class="section cream"><div class="wrap split">
+    <div class="stack">
+      <span class="kick">A lower-cost option</span>
+      <h2>Speech Recognition Cloud Medical Ultra</h2>
+      <p class="lead">Speech recognition for Windows with medical vocabulary included, at NZ$779 per year. It types into any Windows program, and there is a free edition to try first.</p>
+      <div class="row"><a class="btn" href="/speech-recognition-cloud/">About Speech Recognition Cloud</a><a class="btn ghost" href={links.srcMedical}>See Medical Ultra</a></div>
+    </div>
+  </div></section>
+</Base>
