@@ -1,24 +1,63 @@
 ---
 import Base from '../layouts/Base.astro';
 import { links, dp16Options, pricesAsAt } from '../data/site.js';
+
+const faqs = [
+  { q: 'Can I buy Dragon Professional 16 in New Zealand?', a: 'Yes. Voice Recognition Australia sells Dragon Professional 16 to New Zealand customers through its online store, with prices shown in New Zealand dollars. It is available as a full licence download, an annual subscription, an upgrade and an educational or student licence.' },
+  { q: 'How much does Dragon Professional 16 cost in New Zealand?', a: `Dragon Professional 16 costs NZ$1,174 for the full licence download, NZ$939 for the annual subscription, from NZ$585 for an upgrade and NZ$644 for the educational or student licence. These New Zealand dollar prices were read from the Voice Recognition Australia store on ${pricesAsAt} and are converted from Australian dollars, so the checkout shows the current figure.` },
+  { q: 'Does Dragon Professional 16 work offline?', a: 'Yes. Dragon Professional 16 is a locally installed Windows application that runs without an internet connection once it is installed and activated. There is no cloud processing, so dictated audio does not leave your computer.' },
+  { q: 'Is Dragon Professional 16 available for Mac?', a: 'No. Dragon Professional 16 is a Windows-only product for Windows 10 and Windows 11. There is no Mac version, because Nuance discontinued Dragon for Mac.' },
+  { q: 'Can Dragon Professional 16 transcribe meetings?', a: 'No. Dragon Professional 16 is designed for single-speaker audio only. It will not reliably transcribe multi-speaker conversations, interviews or meeting recordings. It can transcribe single-speaker recordings in MP3, WAV, WMA, DS2 and DSS formats.' },
+  { q: 'What is happening to Dragon Professional Anywhere?', a: 'Dragon Professional Anywhere cannot be bought after 31 December 2026. Dragon Professional Anywhere is the cloud version, which requires an internet connection. Dragon Professional 16 is the locally installed version. Users of Dragon Professional Anywhere can talk to Voice Recognition Australia about their options.' },
+  { q: 'Is there a trial of Dragon Professional 16?', a: 'Yes. A 15-day trial of Dragon Professional 16 is available. Contact Voice Recognition Australia to arrange trial access.' },
+];
 ---
 <Base
-  title="Dragon Professional 16 in New Zealand | Voice Recognition NZ"
-  description="Dragon Professional 16 for Windows: full licence, annual subscription, upgrade and student options, priced in NZD. Supplied and supported by Voice Recognition Australia since 2003."
+  title="Dragon Professional 16 in New Zealand: Price and Options"
+  description="Dragon Professional 16 is offline dictation software for Windows. Buy it in New Zealand: full licence NZ$1,174, subscription NZ$939."
   path="/dragon-professional/"
+  crumb="Dragon Professional 16"
+  faqs={faqs}
 >
   <section class="section cream"><div class="wrap stack">
-    <span class="kick">Desktop licence</span>
+    <span class="kick">Desktop dictation software for Windows</span>
     <h1>Dragon Professional 16<br /><span class="accent">in New Zealand.</span></h1>
-    <p class="lead">A desktop licence you own, for Windows. We have supplied and supported Dragon since 2003, and we still do.</p>
+    <p class="lead"><strong>Dragon Professional 16 is dictation software installed on your Windows PC that works offline after activation. New Zealand customers can buy it from Voice Recognition Australia, which has supplied and supported Dragon since 2003.</strong></p>
     <div class="row"><a class="btn" href={links.dragonPro}>See Dragon Professional options</a><a class="btn ghost" href="/#talk">Ask a question</a></div>
   </div></section>
 
-  <section class="section"><div class="wrap stack" style="gap:24px">
-    <h2>Options and New Zealand pricing</h2>
+  <section class="section"><div class="wrap stack" style="gap:20px">
+    <h2>Dragon Professional 16 at a glance</h2>
+    <div class="tablebox">
+      <table class="spec">
+        <tbody>
+          <tr><th scope="row">What it is</th><td>Dictation software installed locally on a Windows PC.</td></tr>
+          <tr><th scope="row">Price in New Zealand</th><td>Full licence NZ$1,174. Annual subscription NZ$939. Upgrade from NZ$585. Educational or student NZ$644.</td></tr>
+          <tr><th scope="row">Works on</th><td>Windows 10 and Windows 11. There is no Mac version.</td></tr>
+          <tr><th scope="row">Internet</th><td>Not needed once installed and activated. No cloud processing.</td></tr>
+          <tr><th scope="row">Customisation</th><td>Custom words, AutoText shortcuts and voice macros.</td></tr>
+          <tr><th scope="row">Recordings</th><td>Transcribes single-speaker audio files: MP3, WAV, WMA, DS2 and DSS.</td></tr>
+          <tr><th scope="row">Microphones</th><td>USB and 3.5mm microphones. Apple AirPods are not supported for dictation.</td></tr>
+          <tr><th scope="row">Trial</th><td>15-day trial, arranged through Voice Recognition Australia.</td></tr>
+          <tr><th scope="row">What it does not do</th><td>It will not reliably transcribe meetings, interviews or other multi-speaker audio.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="verified">Verified {pricesAsAt}. New Zealand dollar prices are converted from Australian dollars and the checkout shows the current price.</p>
+  </div></section>
+
+  <section class="section cream"><div class="wrap prose">
+    <h2>Can I buy Dragon Professional 16 in New Zealand?</h2>
+    <p class="answer">Yes. Voice Recognition Australia sells Dragon Professional 16 to New Zealand customers through its online store, priced in New Zealand dollars.</p>
+    <p>You can choose a full licence, an annual subscription, an upgrade or an educational licence from the <a href={links.dragonPro}>Dragon Professional range at Voice Recognition Australia</a>.</p>
+
+    <h2>How much does Dragon Professional 16 cost in New Zealand?</h2>
+    <p class="answer">Dragon Professional 16 costs NZ$1,174 for the full licence, NZ$939 for the annual subscription, from NZ$585 for an upgrade and NZ$644 for the educational or student licence.</p>
+  </div>
+  <div class="wrap" style="margin-top:20px">
     <div class="tablebox">
       <table>
-        <thead><tr><th>Option</th><th>Price</th><th><span class="small" style="text-transform:none;letter-spacing:0">Store page</span></th></tr></thead>
+        <thead><tr><th>Option</th><th>Price</th><th>Store page</th></tr></thead>
         <tbody>
           {dp16Options.map((o) => (
             <tr><td><b>{o.name}</b></td><td>{o.price}</td><td><a href={o.url}>View</a></td></tr>
@@ -26,21 +65,27 @@ import { links, dp16Options, pricesAsAt } from '../data/site.js';
         </tbody>
       </table>
     </div>
-    <p class="small">NZD prices as at {pricesAsAt}, converted from Australian dollars. The checkout shows the current price. Ask us about volume pricing.</p>
+  </div>
+  <div class="wrap prose" style="margin-top:36px">
+    <h2>Does Dragon Professional 16 work without the internet?</h2>
+    <p class="answer">Yes. Dragon Professional 16 runs without an internet connection once it is installed and activated.</p>
+    <p>There is no cloud processing, so dictated audio stays on your computer. That matters to legal, healthcare and government users with data handling requirements, and to anyone with an unreliable connection.</p>
+
+    <h2>What is the difference between Dragon Professional 16 and Dragon Professional Anywhere?</h2>
+    <p class="answer">Dragon Professional 16 is installed on your PC and works offline, while Dragon Professional Anywhere is the cloud version and needs an internet connection.</p>
+    <p>Dragon Professional Anywhere cannot be bought after 31 December 2026. If you use it now, <a href="/#talk">talk to us about your options</a>.</p>
+
+    <h2>Can Dragon Professional 16 transcribe meetings or recordings?</h2>
+    <p class="answer">Dragon Professional 16 transcribes single-speaker recordings only, and will not reliably transcribe meetings or interviews.</p>
+    <p>Supported formats for single-speaker audio are MP3, WAV, WMA, DS2 and DSS.</p>
+
+    <h2>Is there a lower-cost alternative to Dragon Professional 16?</h2>
+    <p class="answer">Yes. Speech Recognition Cloud is speech to text software for Windows from NZ$188 per year, with a free plan to try first.</p>
+    <p>It types at your cursor in any Windows program but needs an internet connection, so it does not replace Dragon Professional 16 for offline work. Read more about <a href="/speech-recognition-cloud/">Speech Recognition Cloud in New Zealand</a>. Clinicians should also look at <a href="/dragon-medical-one/">Dragon Medical One</a>.</p>
   </div></section>
 
-  <section class="section cream"><div class="wrap grid g2">
-    <div class="card">
-      <span class="kick">Dragon Professional Anywhere</span>
-      <h3>On Dragon Professional Anywhere?</h3>
-      <p style="color:var(--body)">It can't be bought after 31 December 2026. Talk to us about your options.</p>
-      <div style="padding-top:8px"><a class="btn ghost" href="/#talk">Talk to us</a></div>
-    </div>
-    <div class="card">
-      <span class="kick">A lower-cost option</span>
-      <h3>Speech Recognition Cloud</h3>
-      <p style="color:var(--body)">Speech recognition for Windows that types into any program, from NZ$188 per year, with a free edition to try first.</p>
-      <div style="padding-top:8px"><a class="btn" href="/speech-recognition-cloud/">About Speech Recognition Cloud</a></div>
-    </div>
+  <section class="section"><div class="wrap narrow">
+    <h2 style="text-align:center;margin-bottom:24px">Dragon Professional 16 in New Zealand: common questions</h2>
+    {faqs.map((f) => <details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
   </div></section>
 </Base>

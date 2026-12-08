@@ -1,50 +1,63 @@
 ---
 import Base from '../layouts/Base.astro';
 import { links, srcEditions, pricesAsAt } from '../data/site.js';
+
+const faqs = [
+  { q: 'Can I buy Speech Recognition Cloud in New Zealand?', a: 'Yes. Speech Recognition Cloud is sold to New Zealand customers through the Voice Recognition Australia online store, with prices shown in New Zealand dollars. It is a download for Windows 10 and Windows 11, so there is nothing to ship. New Zealand users can start on the Free plan without a credit card and move to a paid edition later.' },
+  { q: 'How much does Speech Recognition Cloud cost in New Zealand?', a: `Speech Recognition Cloud has a Free plan at NZ$0. Paid editions are annual subscriptions: Personal is NZ$188 per year, Professional is NZ$354 per year and Medical Ultra is NZ$779 per year. These New Zealand dollar prices were read from the store on ${pricesAsAt} and are converted from Australian dollars, so the checkout shows the current figure.` },
+  { q: 'Is there a free version of Speech Recognition Cloud?', a: 'Yes. The Speech Recognition Cloud Free plan gives you 20 minutes of dictation per month and needs no credit card. Every new account also gets 30 days of Professional with unlimited dictation. After the 30 days you move to the Free plan unless you choose a paid edition.' },
+  { q: 'Does Speech Recognition Cloud work on a Mac?', a: 'No. Speech Recognition Cloud is a Windows application for Windows 10 and Windows 11, and there is no Mac version yet. The Professional and Medical Ultra editions include a companion app for iPhone and Android that works as a wireless microphone for your PC or records voice notes that are sent to your PC.' },
+  { q: 'Does Speech Recognition Cloud need voice training?', a: 'No. Speech Recognition Cloud needs no voice profile and no calibration. You install it, click where the text should go and start dictating. Recognition is done by cloud-based AI, so it needs an internet connection.' },
+  { q: 'Is Speech Recognition Cloud a meeting transcription tool?', a: 'No. Speech Recognition Cloud is cursor-based speech to text software for one person dictating. You place your cursor where you want the text, speak, and the text is typed at the cursor. It is not a meeting recorder, an AI note-taker or a transcription service.' },
+  { q: 'Which Speech Recognition Cloud edition do doctors use?', a: 'Doctors and other clinicians use Speech Recognition Cloud Medical Ultra, the edition with specialised medical vocabularies. Medical Ultra is English only, and it deliberately leaves out the AI Modes found in the Professional edition so that clinical text is not sent to AI models for rewriting.' },
+];
 ---
 <Base
-  title="Speech Recognition Cloud in New Zealand | Dictation Software for Windows"
-  description="Speech Recognition Cloud is speech recognition software for Windows. Talk, and punctuated text appears at your cursor in any program. Free edition available. Paid editions priced in NZD."
+  title="Speech Recognition Cloud NZ: Price, Editions, Free Plan"
+  description="Speech Recognition Cloud is speech to text software for Windows, sold in New Zealand in NZD. Free plan, then from NZ$188 per year."
   path="/speech-recognition-cloud/"
+  crumb="Speech Recognition Cloud"
+  faqs={faqs}
 >
   <section class="section cream"><div class="wrap stack">
-    <span class="kick">Speech recognition for Windows</span>
-    <h1>Speech Recognition Cloud<br /><span class="accent">for New Zealand.</span></h1>
-    <p class="lead">Click where the text should go, talk normally, and punctuated text appears at your cursor. It works in any Windows program and needs no voice training.</p>
+    <span class="kick">Speech to text software for Windows</span>
+    <h1>Speech Recognition Cloud<br /><span class="accent">in New Zealand.</span></h1>
+    <p class="lead"><strong>Speech Recognition Cloud is speech to text software for Windows that types what you say at your cursor, in any program. New Zealand customers can use the Free plan or buy a paid edition in New Zealand dollars.</strong></p>
     <div class="row"><a class="btn" href={links.srcFree}>Download free</a><a class="btn ghost" href={links.srcAll}>See all editions in NZD</a></div>
-    <ul class="ticks"><li>Free plan, no credit card</li><li>30 days of Professional with every signup</li><li>Windows 10 and 11</li></ul>
+    <ul class="ticks"><li>Free plan, no credit card</li><li>30 days of Professional with every new account</li><li>Windows 10 and 11</li></ul>
   </div></section>
 
-  <section class="section"><div class="wrap split">
-    <div class="stack">
-      <h2>Your cursor is the microphone.</h2>
-      <p class="lead">There is no separate dictation window to copy and paste from. The text lands wherever your cursor is.</p>
+  <section class="section"><div class="wrap stack" style="gap:20px">
+    <h2>Speech Recognition Cloud at a glance</h2>
+    <div class="tablebox">
+      <table class="spec">
+        <tbody>
+          <tr><th scope="row">What it is</th><td>Cursor-based speech to text software. You speak and the text is typed where your cursor is.</td></tr>
+          <tr><th scope="row">Price in New Zealand</th><td>Free plan NZ$0. Personal NZ$188, Professional NZ$354, Medical Ultra NZ$779 per year.</td></tr>
+          <tr><th scope="row">Free plan</th><td>20 minutes of dictation per month. No credit card.</td></tr>
+          <tr><th scope="row">Works on</th><td>Windows 10 and Windows 11. There is no Mac version.</td></tr>
+          <tr><th scope="row">Works in</th><td>Any Windows program: Word, Outlook, web forms, records systems.</td></tr>
+          <tr><th scope="row">Languages</th><td>57 languages on Free, Personal and Professional. Medical Ultra is English only.</td></tr>
+          <tr><th scope="row">Voice training</th><td>None. No voice profile and no calibration.</td></tr>
+          <tr><th scope="row">Internet</th><td>Required. Recognition is done by cloud-based AI.</td></tr>
+          <tr><th scope="row">How text appears</th><td>As a finished, punctuated paragraph when you stop speaking, not word by word.</td></tr>
+          <tr><th scope="row">What it is not</th><td>Not a meeting recorder, an AI note-taker or a transcription service.</td></tr>
+        </tbody>
+      </table>
     </div>
-    <ol class="steps">
-      <li><b>Click where the text should go.</b><span>Patient records, Word, Outlook, a web form. Any Windows program.</span></li>
-      <li><b>Talk normally.</b><span>No voice training. Punctuation is included.</span></li>
-      <li><b>It types.</b><span>Punctuated text appears at your cursor.</span></li>
-    </ol>
+    <p class="verified">Verified {pricesAsAt}. New Zealand dollar prices are converted from Australian dollars and the checkout shows the current price.</p>
   </div></section>
 
-  <section class="section cream"><div class="wrap split">
-    <div class="stack">
-      <span class="kick">At your desk</span>
-      <h3>Talk, and it types into any Windows program.</h3>
-      <p style="color:var(--body)">Use it for emails, letters, reports and notes, in the software you already work in.</p>
-    </div>
-    <div class="stack">
-      <span class="kick">On your phone</span>
-      <h3>Record a voice note, and the text lands on your PC.</h3>
-      <p style="color:var(--body)">Dictate away from your desk and pick the text up when you are back at it.</p>
-    </div>
-  </div></section>
+  <section class="section cream"><div class="wrap prose">
+    <h2>Can I buy Speech Recognition Cloud in New Zealand?</h2>
+    <p class="answer">Yes. Speech Recognition Cloud is sold to New Zealand customers through the Voice Recognition Australia online store, priced in New Zealand dollars.</p>
+    <p>It is a download for Windows, so there is nothing to ship to New Zealand. You can start on the Free plan and move to a paid edition from <a href={links.srcAll}>Voice Recognition Australia's speech to text range</a> when you need more. The product has its own site at <a href="https://speechrecognition.cloud/">speechrecognition.cloud</a>, where its features and guides are documented.</p>
 
-  <section class="section"><div class="wrap stack" style="gap:28px">
-    <div class="stack" style="gap:10px">
-      <h2>Editions and New Zealand pricing</h2>
-      <p class="lead">Start on the Free edition and move up when you need to. Medical Ultra includes medical vocabulary.</p>
-    </div>
+    <h2>How much does Speech Recognition Cloud cost in New Zealand?</h2>
+    <p class="answer">Speech Recognition Cloud costs from NZ$0 on the Free plan to NZ$779 per year for Medical Ultra, with Personal at NZ$188 and Professional at NZ$354 per year.</p>
+    <p>All paid editions are annual subscriptions and you can cancel at any time.</p>
+  </div>
+  <div class="wrap" style="margin-top:28px">
     <div class="grid g4">
       {srcEditions.map((e) => (
         <div class={e.featured ? 'card featured' : 'card'}>
@@ -55,14 +68,43 @@ import { links, srcEditions, pricesAsAt } from '../data/site.js';
         </div>
       ))}
     </div>
-    <p class="small">NZD prices as at {pricesAsAt}, converted from Australian dollars. The checkout shows the current price. Student and multi-user packs are also available in the <a href={links.srcAll}>store</a>.</p>
+  </div></section>
+
+  <section class="section"><div class="wrap prose">
+    <h2>How does Speech Recognition Cloud work?</h2>
+    <p class="answer">Speech Recognition Cloud types at your cursor: click where the text should go, turn the microphone on, speak, and the finished paragraph appears when you stop.</p>
+    <p>Text does not appear word by word while you talk. Speech Recognition Cloud waits for the whole passage so the AI can use full-sentence context, then delivers it punctuated and formatted. You can dictate for up to 20 minutes in one continuous session.</p>
+
+    <h2>Does Speech Recognition Cloud work on a Mac or a phone?</h2>
+    <p class="answer">No, not as a Mac application. Speech Recognition Cloud runs on Windows 10 and Windows 11 only.</p>
+    <p>The Professional and Medical Ultra editions include a companion app for iPhone and Android. It turns your phone into a wireless microphone for your PC, or in Voice Notes mode lets you dictate a document on your phone and send the text to your PC.</p>
+
+    <h2>Which Speech Recognition Cloud edition do doctors in New Zealand use?</h2>
+    <p class="answer">Clinicians use Speech Recognition Cloud Medical Ultra, the edition with specialised medical vocabularies, at NZ$779 per year.</p>
+    <p>Medical Ultra is English only. It deliberately leaves out the AI Modes that the Professional edition has, so clinical text is not sent to AI models for rewriting. If you want a product built only for clinical dictation, compare it with <a href="/dragon-medical-one/">Dragon Medical One</a>.</p>
+
+    <h2>Is my dictation stored?</h2>
+    <p class="answer">No. Speech Recognition Cloud processes your audio and discards it immediately, and the transcribed text is delivered to your cursor and not stored on its servers.</p>
+    <p>Connections are encrypted and your data is not used to train AI models.</p>
+
+    <h2>Speech Recognition Cloud or Dragon: which suits you?</h2>
+    <p class="answer">Speech Recognition Cloud suits people who want low-cost dictation in any Windows program, Dragon Medical One suits clinical teams, and Dragon Professional 16 suits people who must work offline.</p>
+  </div>
+  <div class="wrap" style="margin-top:20px">
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Product</th><th>Best for</th><th>Price from</th><th>Needs internet</th></tr></thead>
+        <tbody>
+          <tr><td><b>Speech Recognition Cloud</b></td><td>Everyday dictation in any Windows program</td><td>NZ$0 (Free plan)</td><td>Yes</td></tr>
+          <tr><td><a href="/dragon-medical-one/"><b>Dragon Medical One</b></a></td><td>Clinical dictation for practices and hospitals</td><td>NZ$1,760 per user, per year</td><td>Yes</td></tr>
+          <tr><td><a href="/dragon-professional/"><b>Dragon Professional 16</b></a></td><td>Offline dictation and a licence you own</td><td>NZ$585 (upgrade)</td><td>No, after activation</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div></section>
 
   <section class="section cream"><div class="wrap narrow">
-    <h2 style="text-align:center;margin-bottom:24px">Questions</h2>
-    <details class="faq"><summary>Is there really a free edition?</summary><p>Yes. The Free edition costs nothing and needs no credit card. Every signup also includes 30 days of Professional.</p></details>
-    <details class="faq"><summary>Do I have to train it to my voice?</summary><p>No. There is no voice training. Install it, click where you want the text, and talk.</p></details>
-    <details class="faq"><summary>Which edition do doctors use?</summary><p>Medical Ultra. It is the edition that includes medical vocabulary.</p></details>
-    <details class="faq"><summary>Are the prices in New Zealand dollars?</summary><p>Yes. The store shows New Zealand dollar prices to New Zealand visitors, and the checkout shows the final price before you pay.</p></details>
+    <h2 style="text-align:center;margin-bottom:24px">Speech Recognition Cloud in New Zealand: common questions</h2>
+    {faqs.map((f) => <details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
   </div></section>
 </Base>

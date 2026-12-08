@@ -1,46 +1,81 @@
 ---
 import Base from '../layouts/Base.astro';
-import { links, dmoFrom, pricesAsAt } from '../data/site.js';
+import { links, dmoFrom, pricesAsAt, VRA } from '../data/site.js';
+
+const faqs = [
+  { q: 'Can I buy Dragon Medical One in New Zealand?', a: `Yes. Voice Recognition Australia sells Dragon Medical One to New Zealand practices and clinicians through its online store, with prices shown in New Zealand dollars. Dragon Medical One is a cloud subscription licensed per clinician, so there is nothing to ship. The price is from ${dmoFrom} per user, per year.` },
+  { q: 'How much does Dragon Medical One cost in New Zealand?', a: `Dragon Medical One costs from ${dmoFrom} per user, per year from Voice Recognition Australia, as read from the store on ${pricesAsAt}. A lower price applies on the automatic renewal option, and volume pricing is available for practices and hospitals. The New Zealand dollar price is converted from Australian dollars, so the checkout shows the current figure.` },
+  { q: 'What is included with a Dragon Medical One subscription?', a: 'A Dragon Medical One subscription from Voice Recognition Australia includes the licence, the PowerMic Mobile app, remote installation, one hour of personalised training and 12 months of technical support. PowerMic Mobile turns an iPhone or Android phone into a secure wireless microphone.' },
+  { q: 'Do I need to train Dragon Medical One to my voice?', a: 'No significant voice training is required. Dragon Medical One uses cloud-based AI that adapts to your accent and dictation style over time. You select your medical specialty when you first log in and can start dictating straight away.' },
+  { q: 'Is Dragon Medical One an AI scribe?', a: 'No. Dragon Medical One produces verbatim transcription: exactly what you say appears in your clinical notes. AI scribes listen to a consultation and generate summarised or restructured notes, so their output is not a verbatim record. Dragon Medical One keeps the clinician in direct control of the wording.' },
+  { q: 'Does Dragon Medical One need an internet connection?', a: 'Yes. Dragon Medical One is a cloud product. All speech processing happens on Microsoft Azure servers and your computer runs a small, lightweight app, so it needs an internet connection while you dictate.' },
+  { q: 'Is there a cheaper alternative to Dragon Medical One in New Zealand?', a: 'Yes. Speech Recognition Cloud Medical Ultra is speech to text software for Windows with specialised medical vocabularies, at NZ$779 per year, and Speech Recognition Cloud has a free plan to try first. It types at your cursor in any Windows program. It is English only on the Medical Ultra edition.' },
+];
 ---
 <Base
-  title="Dragon Medical One in New Zealand | Voice Recognition NZ"
-  description="Dragon Medical One is cloud clinical dictation, licensed per user. Supplied and supported by Voice Recognition Australia since 2003, with pricing in NZD."
+  title="Dragon Medical One in New Zealand: Price and How to Buy"
+  description="Dragon Medical One is cloud clinical dictation, licensed per clinician. Buy it in New Zealand from NZ$1,760 per user, per year."
   path="/dragon-medical-one/"
+  crumb="Dragon Medical One"
+  faqs={faqs}
 >
   <section class="section cream"><div class="wrap stack">
-    <span class="kick">Practices and hospitals</span>
+    <span class="kick">Clinical dictation for practices and hospitals</span>
     <h1>Dragon Medical One<br /><span class="accent">in New Zealand.</span></h1>
-    <p class="lead">Cloud clinical dictation, licensed per user. We have supplied and supported Dragon since 2003, and we still do.</p>
+    <p class="lead"><strong>Dragon Medical One is cloud-based clinical dictation software, licensed per clinician. New Zealand practices and hospitals can buy it from Voice Recognition Australia, which has supplied and supported Dragon since 2003.</strong></p>
     <p class="price" style="font-size:28px">From {dmoFrom} <span class="small" style="font-family:Inter,sans-serif;font-weight:400">per user, per year</span></p>
     <div class="row"><a class="btn" href={links.dmo}>See Dragon Medical One</a><a class="btn ghost" href="/#talk">Ask about volume pricing</a></div>
-    <p class="small">NZD price as at {pricesAsAt}, converted from Australian dollars. The checkout shows the current price.</p>
   </div></section>
 
-  <section class="section"><div class="wrap grid g2">
-    <div class="card">
-      <h3>Per-user licensing</h3>
-      <p style="color:var(--body)">Each clinician has their own licence, billed per user, per year.</p>
+  <section class="section"><div class="wrap stack" style="gap:20px">
+    <h2>Dragon Medical One at a glance</h2>
+    <div class="tablebox">
+      <table class="spec">
+        <tbody>
+          <tr><th scope="row">What it is</th><td>Cloud clinical dictation. What you say is typed into your clinical notes, word for word.</td></tr>
+          <tr><th scope="row">Price in New Zealand</th><td>From {dmoFrom} per user, per year. Lower on automatic renewal. Volume pricing for practices and hospitals.</td></tr>
+          <tr><th scope="row">Licensing</th><td>Per clinician, annual subscription.</td></tr>
+          <tr><th scope="row">Included</th><td>Licence, PowerMic Mobile app, remote installation, one hour of personalised training, 12 months of technical support.</td></tr>
+          <tr><th scope="row">Works in</th><td>Any text field in your clinical software, including Epic and Cerner in hospitals.</td></tr>
+          <tr><th scope="row">Voice training</th><td>No significant training. You choose your specialty and start dictating.</td></tr>
+          <tr><th scope="row">Runs on</th><td>Microsoft Azure, with a small app on your Windows PC.</td></tr>
+          <tr><th scope="row">Internet</th><td>Required. All speech processing happens in the cloud.</td></tr>
+          <tr><th scope="row">What it is not</th><td>Not an AI scribe. It does not summarise or rewrite a consultation.</td></tr>
+          <tr><th scope="row">Main drawback</th><td>It is the most expensive of the three products on this site, priced per clinician every year.</td></tr>
+        </tbody>
+      </table>
     </div>
-    <div class="card">
-      <h3>Volume pricing</h3>
-      <p style="color:var(--body)">Practices and hospitals licensing several clinicians can ask us for volume pricing.</p>
-    </div>
-    <div class="card">
-      <h3>Supported by people who know Dragon</h3>
-      <p style="color:var(--body)">Voice Recognition Australia has supplied and supported Dragon since 2003.</p>
-    </div>
-    <div class="card">
-      <h3>Renewing an existing licence</h3>
-      <p style="color:var(--body)">Already on Dragon Medical One? Email us with what you have and we will tell you your options.</p>
-    </div>
+    <p class="verified">Verified {pricesAsAt}. The New Zealand dollar price is converted from Australian dollars and the checkout shows the current price.</p>
   </div></section>
 
-  <section class="section cream"><div class="wrap split">
-    <div class="stack">
-      <span class="kick">A lower-cost option</span>
-      <h2>Speech Recognition Cloud Medical Ultra</h2>
-      <p class="lead">Speech recognition for Windows with medical vocabulary included, at NZ$779 per year. It types into any Windows program, and there is a free edition to try first.</p>
-      <div class="row"><a class="btn" href="/speech-recognition-cloud/">About Speech Recognition Cloud</a><a class="btn ghost" href={links.srcMedical}>See Medical Ultra</a></div>
-    </div>
+  <section class="section cream"><div class="wrap prose">
+    <h2>Can I buy Dragon Medical One in New Zealand?</h2>
+    <p class="answer">Yes. Voice Recognition Australia sells Dragon Medical One to New Zealand practices and clinicians through its online store, priced in New Zealand dollars.</p>
+    <p>Dragon Medical One is a cloud subscription, so there is nothing to ship. Orders are placed with <a href={`${VRA}/`}>Voice Recognition Australia</a>, which is based in Queensland, Australia. Queensland is two to three hours behind New Zealand, depending on daylight saving.</p>
+
+    <h2>How much does Dragon Medical One cost in New Zealand?</h2>
+    <p class="answer">Dragon Medical One costs from {dmoFrom} per user, per year from Voice Recognition Australia.</p>
+    <p>A lower price applies if you choose the automatic renewal option. Practices and hospitals licensing several clinicians can <a href="/#talk">ask for volume pricing</a>.</p>
+
+    <h2>What is included with Dragon Medical One?</h2>
+    <p class="answer">Dragon Medical One from Voice Recognition Australia includes the licence, the PowerMic Mobile app, remote installation, one hour of personalised training and 12 months of technical support.</p>
+    <p>PowerMic Mobile turns your iPhone or Android phone into a secure wireless microphone, so you can move between consulting rooms and computers without carrying separate hardware.</p>
+
+    <h2>Is Dragon Medical One an AI scribe?</h2>
+    <p class="answer">No. Dragon Medical One produces verbatim transcription, so exactly what you say appears in your clinical notes.</p>
+    <p>AI scribes listen to the consultation and generate summarised or restructured notes. That output is not a verbatim record. Dragon Medical One suits clinicians who want to stay in direct control of the wording.</p>
+
+    <h2>Does Dragon Medical One need voice training or special hardware?</h2>
+    <p class="answer">No. Dragon Medical One needs no significant voice training and no hardware upgrade.</p>
+    <p>It adapts to your accent and dictation style over time. All speech processing happens on Microsoft Azure servers, so your computer runs only a small app. It does need an internet connection while you dictate.</p>
+
+    <h2>Is there a cheaper alternative to Dragon Medical One in New Zealand?</h2>
+    <p class="answer">Yes. Speech Recognition Cloud Medical Ultra is speech to text software with medical vocabularies at NZ$779 per year, and it has a free plan to try first.</p>
+    <p>It types at your cursor in any Windows program and is English only on the Medical Ultra edition. Read more about <a href="/speech-recognition-cloud/">Speech Recognition Cloud in New Zealand</a>, or if you need to work without an internet connection, see <a href="/dragon-professional/">Dragon Professional 16</a>.</p>
+  </div></section>
+
+  <section class="section"><div class="wrap narrow">
+    <h2 style="text-align:center;margin-bottom:24px">Dragon Medical One in New Zealand: common questions</h2>
+    {faqs.map((f) => <details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
   </div></section>
 </Base>
